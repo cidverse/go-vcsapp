@@ -8,7 +8,7 @@ require (
 	github.com/cidverse/go-vcs v0.0.0-20261101140518-d14ae70807d4
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/google/go-github/v93 v93.0.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/stretchr/testify v1.12.1
 	gitlab.com/gitlab-org/api/client-go/v3 v3.80.0
 )
